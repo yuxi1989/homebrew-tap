@@ -1,6 +1,6 @@
 cask "macos-displayport-audio-fix" do
-  version "1.2.2"
-  sha256 "e0b075127ed9afc92ec308fb50cb4b1eb3fa44f1eb4a149900f762e858a147c4"
+  version "1.2.3"
+  sha256 "252fd79a6276b2e3b7674a826965cdc281b5651d2257627cfcd313e79293bd99"
 
   url "https://github.com/yuxi1989/macos-displayport-audio-fix/releases/download/v#{version}/SleepAudioFix.dmg"
   name "SleepAudioFix"
@@ -12,5 +12,6 @@ cask "macos-displayport-audio-fix" do
   zap trash: [
     "~/Library/LaunchAgents/com.local.audiofix.plist",
     "~/Library/Preferences/com.local.audiofix.plist",
+    "~/Library/Preferences/com.local.audiofix.v2.plist",
   ]
 end
