@@ -1,6 +1,6 @@
 cask "macos-displayport-audio-fix" do
-  version "1.2.5"
-  sha256 "ab1bf62109b7d175fef3f39869fd4b306120eb238864e5ece6f3aea174fd6016"
+  version "1.2.6"
+  sha256 "f4e28b73a07096c4050b5046ccb90c97f70f4dc76041d8d7620be0ae729b786f"
 
   url "https://github.com/yuxi1989/macos-displayport-audio-fix/releases/download/v#{version}/SleepAudioFix.dmg"
   name "SleepAudioFix"
